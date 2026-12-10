@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Tarkov Spt Quest Tracker banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#231d19"/><stop offset="1" stop-color="#150f0a"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#fb923c" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#facc15" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#fb923c"/>
+<text x="96" y="251" fill="#fbf2e5" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Tarkov Spt</text><text x="96" y="349" fill="#fbf2e5" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Quest Tracker</text>
+<text x="96" y="415" fill="#b4a48c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">quest chains, item checklist and trader progress in one offline panel.</text>
+<text x="96" y="548" fill="#b4a48c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>
