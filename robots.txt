@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steelpurserpuzzle.github.io/tarkov-spt-quest-tracker/sitemap.xml
